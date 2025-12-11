@@ -1,4 +1,5 @@
 print("Mini Projet : Système de recommandation de films")
+print("c'est un système de recommandation de film basé sur les notes des utilisateurs")
 Utilisateurs = {
     'Amy': {'Family Plot':10, 'Rebecca':5, 'Spellbound':9, 'Star Trek':6},
     'Bill': {'Apocalypto':8, 'Braveheart':3, 'Rebecca':10, 'Spellbound':5, 'Star Trek':7},
